@@ -1,0 +1,12 @@
+DOCUMENTACIÓN OFICIAL:
+
+-> https://reactnative.dev/docs/animated
+
+-> https://reactnative.dev/docs/animatedvalue
+
+-> https://reactnative.dev/docs/animatedvaluexy
+
+
+PLAYLIST:
+
+-> https://www.youtube.com/watch?v=dXVgb3igGJ4&list=PLYxzS__5yYQmdfEyKDrlG5E0F0u7_iIUo
